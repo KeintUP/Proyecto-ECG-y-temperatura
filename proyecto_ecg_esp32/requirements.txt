@@ -1,0 +1,7 @@
+PyQt6==6.12.1
+pyqtgraph==0.14.0
+pyserial==3.5
+numpy==2.5.5
+scipy==1.18.1
+mysql-connector-python==26.10.0
+bcrypt==5.0.0
